@@ -46,8 +46,11 @@ $jsExtra = $jsExtra ?? [];
   </div>
 </footer>
 <script src="js/app.js?v=<?= filemtime(__DIR__ . '/../js/app.js') ?>"></script>
-<?php foreach ($jsExtra as $script): ?>
-<script src="<?= e($script) ?>?v=<?= filemtime(__DIR__ . '/../' . $script) ?>"></script>
+<?php foreach ($jsExtra as $script):
+    $ehLocal = !preg_match('#^https?://#i', $script);
+    $src = $ehLocal ? $script . '?v=' . filemtime(__DIR__ . '/../' . $script) : $script;
+?>
+<script src="<?= e($src) ?>"></script>
 <?php endforeach; ?>
 </body>
 </html>
