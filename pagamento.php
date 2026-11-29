@@ -130,9 +130,12 @@ $check = 'https://www.image2url.com/r2/default/images/1789341600421-2ab05415-cdd
 
             <div id="area_cartao" class="<?= $metodo === 'cartao' ? '' : 'oculto' ?>">
                 <h2 class="checkout-titulo">Pagamento via Cartão</h2>
+<<<<<<< HEAD
 <?php if (PAGAMENTO_SIMULADO === '1'): ?>
                 <p class="dica-demo">Demonstração: use qualquer número de 13 a 16 dígitos, nome, validade e CVV fictícios. <button type="button" class="btn-demo" id="cc-preencher">Preencher com dados de teste</button></p>
 <?php endif; ?>
+=======
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
                 <div class="grid-campos">
                     <div class="campo-ck campo-largo">
                         <label for="cc-nome">Nome no cartão</label>

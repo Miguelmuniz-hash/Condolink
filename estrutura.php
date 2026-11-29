@@ -11,12 +11,20 @@ require __DIR__ . '/includes/header.php';
             </h1>
 
             <p> Apoiada por servidores de alta disponibilidade e criptografia <br>
+<<<<<<< HEAD
                 de ponta, a estrutura da CondoLink garante que os seus <br>
+=======
+                de ponta, a estrututa da CondoLink garante que os seus <br>
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
                 pagamentos e agendamentos estejam sempre protegidos.
             </p>
 
             <div class="botao_plano_estrutua">
+<<<<<<< HEAD
                 <a href="plano.php">Conheça nossos planos</a>
+=======
+                <a href="plano.php">Conheça nosso planos</a>
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
             </div>
 
         </div>

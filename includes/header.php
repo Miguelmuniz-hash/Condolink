@@ -17,6 +17,7 @@ $cssExtra  = $cssExtra  ?? [];
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0D2E63">
     <title><?= e($titulo) ?> | CondoLink</title>
+<<<<<<< HEAD
 <?php
 // Favicon: caminho absoluto a partir da raiz do site, calculado pela pasta real do projeto
 // (funciona em qualquer página, mesmo em subpastas, e não depende do APP_URL estar correto).
@@ -32,6 +33,8 @@ $versaoIcone = is_file(__DIR__ . '/../img/favicon.png') ? filemtime(__DIR__ . '/
     <link rel="icon" type="image/png" sizes="192x192" href="<?= e($baseIcones) ?>favicon.png?v=<?= $versaoIcone ?>">
     <link rel="shortcut icon" href="<?= e($baseIcones) ?>favicon.ico?v=<?= $versaoIcone ?>">
     <link rel="apple-touch-icon" sizes="180x180" href="<?= e($baseIcones) ?>apple-touch-icon.png?v=<?= $versaoIcone ?>">
+=======
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     <link rel="stylesheet" href="css/style.css?v=<?= filemtime(__DIR__ . '/../css/style.css') ?>">
     <link rel="stylesheet" href="css/app.css?v=<?= filemtime(__DIR__ . '/../css/app.css') ?>">
 <?php foreach ($cssExtra as $arquivoCss): ?>

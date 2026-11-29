@@ -6,6 +6,7 @@
    ===================================================================== */
 
 /* ---------- 1. Tokens ---------- */
+<<<<<<< HEAD
 
 
 
@@ -13,6 +14,8 @@
     width: 260px;
 }
 
+=======
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
 :root{
     --azul: #0D2E63;
     --azul-2: #163d7d;
@@ -77,7 +80,11 @@ body.menu-aberto{ overflow: hidden; }
 .nav-toggle.is-open span:nth-child(3){ transform: translateY(-7px) rotate(-45deg); }
 .nav-overlay{ position: fixed; inset: var(--nav-h) 0 0 0; background: rgba(0,0,0,.5); z-index: 99; }
 
+<<<<<<< HEAD
 @media (max-width: 1024px){
+=======
+@media (max-width: 860px){
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     .nav-toggle{ display: flex; }
     .nav-menu{
         position: fixed; top: var(--nav-h); right: 0; bottom: 0; z-index: 101;
@@ -377,7 +384,11 @@ body.menu-aberto{ overflow: hidden; }
     /* estrutura */
     .estrutura-informações{ flex-direction: column; padding: 0 16px; }
     .reunirtudo_estrutura{ padding: 0 4px; }
+<<<<<<< HEAD
     .tecnologia-azul{ width: 100%; height: auto; margin-top: 20px; box-sizing: border-box; }
+=======
+    .tecnologia-azul{ width: 100%; height: auto; margin-top: 20px; }
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     .tecnologia-azul img{ width: 100%; max-width: 350px; }
     .informações2_estrutura{ flex-direction: column; }
 
@@ -436,6 +447,7 @@ body.menu-aberto{ overflow: hidden; }
 @media (prefers-reduced-motion: reduce){
     *, *::before, *::after{ animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+<<<<<<< HEAD
 
 
 /* =====================================================================
@@ -659,3 +671,5 @@ a.navbar-logo, .navbar a, .site-footer a, .atalho, .perfil-voltar, a.btn-azul, a
 .plano-rodape a:hover, .coleta1_item a:hover, .alerta a:hover, .faq-resposta a:hover{ border-bottom-color: var(--azul); }
 .btn-link{ text-decoration: none; border-bottom: 1px solid currentColor; padding: 4px 2px; }
 .perfil-voltar:hover, .footer-contato a:hover{ text-decoration: none; }
+=======
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3

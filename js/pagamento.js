@@ -70,11 +70,15 @@
   });
   cvv.addEventListener('input', function () { cvv.value = cvv.value.replace(/\D/g, '').slice(0, 4); });
 
+<<<<<<< HEAD
   // MODO DEMONSTRAÇÃO: só valida o FORMATO (sem Luhn, sem consultar banco/gateway), então qualquer
   // dado fictício bem formatado é aceito. Para voltar à validação rígida de cartão real, troque
   // MODO_DEMO para false e reative a checagem de Luhn/validade abaixo.
   var MODO_DEMO = true;
 
+=======
+  // Algoritmo de Luhn
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
   function luhn(num) {
     var soma = 0, alterna = false;
     for (var i = num.length - 1; i >= 0; i--) {
@@ -88,6 +92,7 @@
   function validarCartao() {
     var n = numero.value.replace(/\D/g, '');
     if (nome.value.trim().length < 3) return 'Informe o nome como está no cartão.';
+<<<<<<< HEAD
     if (n.length < 13 || n.length > 16) return 'O número do cartão deve ter de 13 a 16 dígitos.';
     var m = /^(\d{2})\/(\d{2})$/.exec(validade.value);
     if (!m || +m[1] < 1 || +m[1] > 12) return 'Validade inválida (use MM/AA).';
@@ -123,6 +128,26 @@
     // Evita clique duplo e dá retorno visual enquanto o servidor processa
     var botao = form.querySelector('.btn-finalizar');
     if (botao) { botao.disabled = true; botao.textContent = 'Processando pagamento...'; }
+=======
+    if (n.length < 13 || n.length > 16 || !luhn(n)) return 'Número de cartão inválido.';
+    var m = /^(\d{2})\/(\d{2})$/.exec(validade.value);
+    if (!m || +m[1] < 1 || +m[1] > 12) return 'Validade inválida (use MM/AA).';
+    var hoje = new Date();
+    var fim = new Date(2000 + (+m[2]), +m[1], 1);   // primeiro dia do mês seguinte à validade
+    if (fim <= hoje) return 'Cartão vencido.';
+    if (cvv.value.length < 3) return 'CVV inválido.';
+    return '';
+  }
+
+  var VALIDAR_CARTAO = true;
+
+  form.addEventListener('submit', function (ev) {
+    if (!VALIDAR_CARTAO || campoMetodo.value !== 'cartao') return;
+    var msg = validarCartao();
+    erroCartao.hidden = !msg;
+    erroCartao.textContent = msg;
+    if (msg) ev.preventDefault();
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
   });
 
   mostrar(campoMetodo.value === 'pix' ? 'pix' : 'cartao');

@@ -13,8 +13,11 @@
 .areas_hero p{ font-size: 17px; }
 .areas_hero span{ color: #D4AF37; }
 
+<<<<<<< HEAD
 
 
+=======
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
 .areas_secao{
     max-width: 1100px;
     margin: 70px auto 0;
@@ -31,7 +34,10 @@
     margin-top: 40px;
 }
 .area_card{
+<<<<<<< HEAD
     height: 100%;
+=======
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     background-color: #ffffff;
     border-radius: 16px;
     overflow: hidden;
@@ -52,9 +58,15 @@
     justify-content: center;
     overflow: hidden;
 }
+<<<<<<< HEAD
 .area_foto img{ width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center; display: block; }
 .area_inicial{ color: #D4AF37; font-size: 64px; font-weight: bold; }
 .area_corpo{ flex: 1; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+=======
+.area_foto img{ width: 100%; height: 100%; object-fit: cover; display: block; }
+.area_inicial{ color: #D4AF37; font-size: 64px; font-weight: bold; }
+.area_corpo{ padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+>>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
 .area_topo{ display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .area_topo h3{ margin: 0; color: #0D2E63; font-size: 20px; }
 .area_status{ font-size: 12px; font-weight: bold; padding: 4px 10px; border-radius: 20px; white-space: nowrap; }
