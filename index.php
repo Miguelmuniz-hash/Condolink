@@ -14,19 +14,11 @@ require __DIR__ . '/includes/header.php';
 
             <p> Centralize reservas de áreas comuns, comunicados <br>
                 e informações importantes do seu condomínio <br>
-<<<<<<< HEAD
                 em um único lugar.
             </p>
 
             <div class="botao_plano">
                 <a href="plano.php">Conheça nossos planos</a>
-=======
-                em um único lugal.
-            </p>
-
-            <div class="botao_plano">
-                <a href="plano.php">Conheça nosso planos</a>
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
             </div>
 
         </div>
@@ -169,7 +161,6 @@ require __DIR__ . '/includes/header.php';
 </section>
 
 </div>
-<<<<<<< HEAD
 <hr class="hr_index">
 
 <div class="como_funciona">
@@ -223,8 +214,6 @@ require __DIR__ . '/includes/header.php';
     <a class="btn-azul" href="areas.php">Conhecer as áreas de lazer</a>
 </section>
 
-=======
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
 <hr class="hr_index" id="nosso-proposito"> 
     
 <div class="como_funciona">
