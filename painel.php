@@ -1,10 +1,6 @@
 <?php
 // Área logada (aplicação principal após login/cadastro).
-<<<<<<< HEAD
 require_once __DIR__ . '/includes/perfil.php';
-=======
-require_once __DIR__ . '/includes/init.php';
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
 $usuario = require_login();
 
 $assinatura = null;
@@ -23,7 +19,6 @@ try {
     error_log('painel: ' . $erro->getMessage());
 }
 
-<<<<<<< HEAD
 // Dados do perfil para a foto e para o checklist de primeiros passos
 $perfil = [];
 try {
@@ -41,8 +36,6 @@ $passos = [
 $feitos = count(array_filter($passos, fn($p) => $p[1]));
 $porcentagem = (int) round($feitos / count($passos) * 100);
 
-=======
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
 $titulo = 'Minha conta';
 require __DIR__ . '/includes/header.php';
 
@@ -51,7 +44,6 @@ $rotulos = ['ativa' => 'Ativa', 'pendente' => 'Aguardando pagamento', 'cancelada
 ?>
 
 <section class="pagina-interna">
-<<<<<<< HEAD
     <header class="pagina-topo painel-boasvindas">
         <?= avatar_html((string) $usuario['nome'], foto_url($perfil['foto_perfil'] ?? null), 'avatar-xl') ?>
         <div>
@@ -67,13 +59,6 @@ $rotulos = ['ativa' => 'Ativa', 'pendente' => 'Aguardando pagamento', 'cancelada
         <a class="atalho" href="<?= e(whatsapp_link('Olá! Preciso de ajuda na CondoLink.')) ?>" target="_blank" rel="noopener noreferrer"><strong>Suporte no WhatsApp</strong><span>Fale com a nossa equipe</span></a>
     </nav>
 
-=======
-    <header class="pagina-topo">
-        <h1>Olá, <span><?= e($primeiroNome) ?></span>!</h1>
-        <p>Esta é a sua área na CondoLink.</p>
-    </header>
-
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     <div class="painel-grid">
         <article class="card-painel">
             <h2>Minha assinatura</h2>
@@ -96,7 +81,6 @@ $rotulos = ['ativa' => 'Ativa', 'pendente' => 'Aguardando pagamento', 'cancelada
             <p><strong><?= e($usuario['nome']) ?></strong></p>
             <p><?= e($usuario['email']) ?></p>
             <p>Perfil: <?= e($usuario['tipo']) ?></p>
-<<<<<<< HEAD
             <a class="btn-azul" href="perfil.php">Editar perfil</a>
         </article>
 
@@ -110,8 +94,6 @@ $rotulos = ['ativa' => 'Ativa', 'pendente' => 'Aguardando pagamento', 'cancelada
                     <span><?php if (!$feito && $link): ?><a href="<?= e($link) ?>"><?= e($rotulo) ?></a><?php else: ?><?= e($rotulo) ?><?php endif; ?><?= $feito ? '<span class="sr-only"> (concluído)</span>' : '' ?></span></li>
 <?php endforeach; ?>
             </ul>
-=======
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
         </article>
 
         <article class="card-painel">

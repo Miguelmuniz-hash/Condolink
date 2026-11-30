@@ -115,15 +115,12 @@ fraudulentos ou que violem os direitos de terceiros (outros moradores ou o condo
 disponível 24 horas por dia. No entanto, não garantimos disponibilidade ininterrupta, podendo haver
 paradas para manutenção programada.</p>
 </div>
-<<<<<<< HEAD
 
 <div class="coleta1_item">
 <p><b>Seus dados, seu controle:</b> depois de entrar, você pode editar seus dados, trocar a foto e a senha ou
 excluir a sua conta a qualquer momento em <a href="perfil.php">Meu perfil</a>. Ao excluir, removemos os dados
 cadastrais, a foto, as assinaturas, os pagamentos, as reservas e os comunicados ligados à conta.</p>
 </div>
-=======
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     </div>
     
 <hr class="divisor divisor_2">
@@ -134,11 +131,7 @@ cadastrais, a foto, as assinaturas, os pagamentos, as reservas e os comunicados 
 Termos de Uso, entre em contato com nosso Encarregado de
 Proteção de Dados (DPO).</p>
 
-<<<<<<< HEAD
 <a class="botao-dpo" href="<?= e(whatsapp_link('Olá! Gostaria de falar com o Encarregado de Proteção de Dados (DPO) da CondoLink.')) ?>" target="_blank" rel="noopener noreferrer"><img src="https://www.image2url.com/r2/default/images/1788991820720-45d21920-515f-4224-86bc-d11518f4e21a.png" alt="" />Falar com o DPO</a>
-=======
-<a href=""><button><img src="https://www.image2url.com/r2/default/images/1788991820720-45d21920-515f-4224-86bc-d11518f4e21a.png" alt="image" />Falar com o DPO</button></a>
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     </div>
 </section>
 </div>

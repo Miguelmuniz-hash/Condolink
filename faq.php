@@ -18,7 +18,6 @@ $faq = [
          'Sim. Cada espaço tem capacidade, regras de uso e status (disponível ou em manutenção) definidos pelo condomínio.'],
         ['O que acontece se uma área estiver em manutenção?',
          'Ela aparece como indisponível e não recebe novas reservas até voltar a ficar ativa.'],
-<<<<<<< HEAD
         ['Com quanta antecedência devo reservar?',
          'Quem define isso é o próprio condomínio, nas regras de cada área (por exemplo, antecedência mínima para o salão de festas). Consulte as regras antes de pedir a reserva.'],
         ['Preciso cancelar uma reserva. O que faço?',
@@ -33,8 +32,6 @@ $faq = [
          'Pelos comunicados, que podem ser classificados como manutenção, assembleia ou avisos gerais. Se uma área sair de uso, marque-a como em manutenção para bloquear novas reservas.'],
         ['Posso gerenciar mais de um condomínio na mesma conta?',
          'Sim, no plano Pro. Ele foi pensado para administradoras e grandes complexos com vários condomínios.'],
-=======
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     ],
     'Planos e pagamento' => [
         ['Quais são os planos disponíveis?',
@@ -46,11 +43,7 @@ $faq = [
         ['Posso trocar de plano?',
          'Pode. Basta contratar outro plano na página de Planos: a nova assinatura passa a valer e a anterior é encerrada.'],
         ['Como cancelo minha assinatura?',
-<<<<<<< HEAD
          'Fale com o nosso suporte pelo WhatsApp, no número (12) 99208-1058, e cuidaremos do cancelamento.'],
-=======
-         'Fale com o nosso suporte pelo WhatsApp ou e-mail e cuidaremos do cancelamento.'],
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     ],
     'Conta e segurança' => [
         ['Esqueci minha senha. E agora?',
@@ -61,15 +54,12 @@ $faq = [
          'Seguimos a LGPD. Você pode ler tudo nos Termos de Privacidade e na Política de Cookies, disponíveis na página de Termos.'],
         ['Posso falar com o encarregado de dados (DPO)?',
          'Pode. O contato do DPO está ao final da página de Termos.'],
-<<<<<<< HEAD
         ['Como altero meus dados, minha foto ou minha senha?',
          'Entre na sua conta e abra Meu perfil. Lá você edita nome, e-mail, telefone e unidade, envia uma foto e troca a senha. Para mudar o e-mail de login, pedimos a senha atual por segurança.'],
         ['Como excluo minha conta?',
          'Em Meu perfil, role até Excluir conta. Pedimos a sua senha e a digitação da palavra EXCLUIR para evitar cliques acidentais. A exclusão é permanente e remove seus dados, assinaturas, pagamentos, reservas e comunicados ligados à conta.'],
         ['Como falo com o suporte?',
          'Pelo WhatsApp (12) 99208-1058. O link está no rodapé de todas as páginas e também na sua área logada.'],
-=======
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     ],
 ];
 

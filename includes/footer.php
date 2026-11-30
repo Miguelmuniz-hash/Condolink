@@ -16,10 +16,7 @@ $jsExtra = $jsExtra ?? [];
       <h3>Institucional</h3>
       <ul>
         <li><a href="index.php#nosso-proposito">Sobre nós</a></li>
-<<<<<<< HEAD
         <li><a href="areas.php">Áreas de lazer</a></li>
-=======
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
         <li><a href="estrutura.php">Estrutura</a></li>
         <li><a href="plano.php">Planos</a></li>
         <li><a href="faq.php">FAQ</a></li>
@@ -30,11 +27,7 @@ $jsExtra = $jsExtra ?? [];
     <div class="footer-column">
       <h3>Suporte</h3>
       <ul>
-<<<<<<< HEAD
         <li><a href="<?= e(whatsapp_link()) ?>" target="_blank" rel="noopener noreferrer">Contato (WhatsApp)</a></li>
-=======
-        <li><a href="https://wa.me" target="_blank">Contato</a></li>
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
         <li><a href="termos.php#privacidade">Política de privacidade</a></li>
         <li><a href="termos.php#termos">Termos de uso</a></li>
         <li><a href="termos.php#cookies">Política de cookies</a></li>
@@ -43,16 +36,11 @@ $jsExtra = $jsExtra ?? [];
 
     <div class="footer-column footer-social-right">
       <h3>Redes sociais</h3>
-<<<<<<< HEAD
       <div class="social-icons-wrapper">
         <a href="<?= e(INSTAGRAM_URL) ?>" target="_blank" rel="noopener noreferrer" aria-label="Instagram da CondoLink" title="Instagram"><img src="https://www.image2url.com/r2/default/images/1787158696740-61a27c41-8caf-474b-8f1f-8d8800867159.png" alt="Instagram"></a>
         <a href="<?= e(whatsapp_link()) ?>" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da CondoLink: (12) 99208-1058" title="WhatsApp"><img src="https://www.image2url.com/r2/default/images/1787158819012-42bbd0f4-7840-47e8-a556-c63e373cecd1.png" alt="WhatsApp"></a>
       </div>
      
-=======
-      <a href="https://www.instagram.com/condolink_/"><img src="https://www.image2url.com/r2/default/images/1787158696740-61a27c41-8caf-474b-8f1f-8d8800867159.png" alt="Instagram"></a>
-      <a href="https://wa.me" target="_blank"><img src="https://www.image2url.com/r2/default/images/1787158819012-42bbd0f4-7840-47e8-a556-c63e373cecd1.png" alt="WhatsApp"></a>
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     </div>
 
     <div class="footer-bottom">

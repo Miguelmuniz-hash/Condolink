@@ -24,11 +24,7 @@
   document.addEventListener('keydown', function (ev) {
     if (ev.key === 'Escape') { abrir(false); toggle.focus(); }
   });
-<<<<<<< HEAD
   window.matchMedia('(min-width: 1025px)').addEventListener('change', function (m) {
-=======
-  window.matchMedia('(min-width: 861px)').addEventListener('change', function (m) {
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
     if (m.matches) abrir(false);
   });
 

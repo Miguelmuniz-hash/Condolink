@@ -12,12 +12,8 @@ node_modules/
 .DS_Store
 Thumbs.db
 .vscode/
-<<<<<<< HEAD
 .idea/
 
 # Fotos de perfil enviadas pelos usuários (mantém só a pasta)
 uploads/perfil/*
 !uploads/perfil/.gitkeep
-=======
-.idea/
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3

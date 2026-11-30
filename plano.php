@@ -12,7 +12,6 @@ $icone = 'https://www.image2url.com/r2/default/images/1789666697739-1e8600a5-2ea
     <p>Do pequeno condomínio às grandes administradoras: reservas de áreas comuns, comunicados e gestão em um só lugar.</p>
 </div>
 
-<<<<<<< HEAD
 <section class="assistente-plano" aria-labelledby="assistente-titulo">
     <h2 id="assistente-titulo">Qual plano combina com o seu condomínio?</h2>
     <p>Informe o tamanho do condomínio e destacamos o plano mais indicado.</p>
@@ -29,19 +28,13 @@ $icone = 'https://www.image2url.com/r2/default/images/1789666697739-1e8600a5-2ea
     <p class="assistente-resultado" id="ass-resultado" role="status" aria-live="polite" hidden></p>
 </section>
 
-=======
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
 <section class="assinaturas_palno">
 <?php foreach ($planos as $plano):
     $destaque = !empty($plano['destaque']);
     $cardClasse = $destaque ? 'div2_plano' : 'div1_plano';
     $listaClasse = $destaque ? 'topicos_azul' : 'topicos_planos';
 ?>
-<<<<<<< HEAD
     <div class="<?= $cardClasse ?>" data-plano="<?= e($plano['slug']) ?>" data-nome="<?= e($plano['nome']) ?>" data-max-unidades="<?= $plano['max_unidades'] === null ? '' : (int) $plano['max_unidades'] ?>" data-max-areas="<?= $plano['max_areas'] === null ? '' : (int) $plano['max_areas'] ?>">
-=======
-    <div class="<?= $cardClasse ?>">
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
 <?php if ($destaque): ?>
         <span class="selo-popular">Mais escolhido</span>
 <?php endif; ?>
@@ -63,10 +56,6 @@ $icone = 'https://www.image2url.com/r2/default/images/1789666697739-1e8600a5-2ea
 
 <p class="plano-rodape">Pague no PIX e ganhe <?= e((int) DESCONTO_PIX) ?>% de desconto. Tem dúvidas? Veja as <a href="faq.php">perguntas frequentes</a>.</p>
 
-<<<<<<< HEAD
 <?php
 $jsExtra = ['js/plano.js'];
 require __DIR__ . '/includes/footer.php';
-=======
-<?php require __DIR__ . '/includes/footer.php';
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3

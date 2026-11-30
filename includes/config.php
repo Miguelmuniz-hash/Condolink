@@ -16,11 +16,8 @@ $padroes = [
     'DESCONTO_ANUAL'      => '0',                                       // % de desconto no ciclo anual
     'DESCONTO_PIX'        => '10',                                      // % de desconto no PIX
     'SESSAO_IDLE_SEGUNDOS'=> '7200',                                    // logout automático por inatividade
-<<<<<<< HEAD
     'WHATSAPP_NUMERO'     => '5512992081058',                           // contato oficial (DDI+DDD+número, só dígitos)
     'INSTAGRAM_URL'       => 'https://www.instagram.com/condolink_/',  // perfil oficial
-=======
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
 ];
 foreach ($padroes as $chave => $valor) {
     if (!defined($chave)) {
@@ -40,7 +37,6 @@ function app_url(): string
     $pasta  = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/')), '/');
     return ($https ? 'https://' : 'http://') . $host . $pasta;
 }
-<<<<<<< HEAD
 
 /** Link da API oficial do WhatsApp (abre direto a conversa). Texto é opcional. */
 function whatsapp_link(string $texto = ''): string
@@ -48,5 +44,3 @@ function whatsapp_link(string $texto = ''): string
     $url = 'https://wa.me/' . WHATSAPP_NUMERO;
     return $texto === '' ? $url : $url . '?text=' . rawurlencode($texto);
 }
-=======
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3

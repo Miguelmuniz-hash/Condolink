@@ -104,11 +104,7 @@ function iniciar_sessao(array $usuario): void
     $_SESSION['usuario_nome'] = $usuario['nome'];
     $_SESSION['usuario_tipo'] = $usuario['tipo'];
     $_SESSION['ultimo_acesso'] = time();
-<<<<<<< HEAD
     unset($_SESSION['csrf'], $_SESSION['usuario_foto']);
-=======
-    unset($_SESSION['csrf']);
->>>>>>> 7bf5f1984a64fb223b5e9cf3eec82a059bd7f5e3
 }
 
 function encerrar_sessao(): void
