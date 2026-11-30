@@ -621,7 +621,7 @@ footer a{
 }
 
 .footer-column ul li a:hover {
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 .footer-social-right {

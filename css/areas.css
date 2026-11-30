@@ -24,12 +24,15 @@
 .areas_secao h2{ color: #0D2E63; font-size: 30px; text-align: center; margin-bottom: 8px; }
 .areas_secao > p{ color: #4a5b78; text-align: center; margin-top: 0; }
 
+/* flex centralizado: a última linha incompleta fica no meio, alinhada ao aviso abaixo */
 .areas_grid{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 30px;
     margin-top: 40px;
 }
+.areas_grid > .area_card{ flex: 0 0 calc((100% - 60px) / 3); max-width: calc((100% - 60px) / 3); }
 .area_card{
     height: 100%;
     background-color: #ffffff;
@@ -63,6 +66,15 @@
 .area_capacidade{ color: #0D2E63; font-weight: bold; font-size: 14px; margin: 0; }
 .area_regras{ color: #4a5b78; font-size: 14px; line-height: 1.5; margin: 0; }
 
+.areas_secao > .areas_exemplo{
+    margin: 28px auto 0;
+    padding: 0 10px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #4a5b78;
+}
+
 .reserva_passos{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -80,10 +92,12 @@
 .reserva_passo p{ margin: 0; color: #4a5b78; font-size: 14px; line-height: 1.5; }
 
 @media (max-width: 900px){
-    .areas_grid, .reserva_passos{ grid-template-columns: repeat(2, 1fr); }
+    .reserva_passos{ grid-template-columns: repeat(2, 1fr); }
+    .areas_grid > .area_card{ flex-basis: calc((100% - 30px) / 2); max-width: calc((100% - 30px) / 2); }
 }
 @media (max-width: 600px){
-    .areas_grid, .reserva_passos{ grid-template-columns: 1fr; }
+    .reserva_passos{ grid-template-columns: 1fr; }
+    .areas_grid > .area_card{ flex-basis: 100%; max-width: 100%; }
     .areas_hero{ margin: 30px 20px 0; }
     .areas_hero h1{ font-size: 32px; }
 }

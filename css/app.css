@@ -117,7 +117,7 @@ body.menu-aberto{ overflow: hidden; }
 .login_fiv .campo-erro{ color: #ffc9c4; }
 .campo .campo-erro{ margin: 6px 0 0; }
 .link-esqueci{ align-self: flex-end; color: var(--dourado); font-size: .85rem; text-decoration: none; margin: -4px 0 4px; font-family: var(--fonte); }
-.link-esqueci:hover{ text-decoration: underline; }
+.link-esqueci:hover{ text-decoration: none; }
 .texto-apoio{ color: #fff; font-family: var(--fonte); font-size: .92rem; line-height: 1.5; margin: 0 0 16px; }
 .login_fiv input[type="email"], .login_fiv input[type="password"], .login_fiv input[type="text"]{ width: 100%; font-size: 1rem; }
 .login_fiv h1{ margin-right: 0; text-align: center; }
@@ -475,7 +475,7 @@ body.menu-aberto{ overflow: hidden; }
 }
 .btn-perigo:hover{ filter: brightness(1.12); transform: translateY(-2px); }
 .btn-perigo[disabled]{ opacity: .45; cursor: not-allowed; transform: none; filter: none; }
-.btn-link{ background: none; border: 0; padding: 8px; color: var(--erro); font: 600 .88rem var(--fonte); text-decoration: underline; cursor: pointer; }
+.btn-link{ background: none; border: 0; padding: 8px; color: var(--erro); font: 600 .88rem var(--fonte); text-decoration: none; cursor: pointer; }
 .btn-link:hover{ filter: brightness(1.2); }
 .card-painel .dica, .dica{ color: var(--texto-suave); font-size: .86rem; line-height: 1.45; margin: 0 0 14px; }
 .rotulo-fake{ display: block; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--azul); margin-bottom: 6px; }
@@ -500,7 +500,7 @@ body.menu-aberto{ overflow: hidden; }
 .perfil-foto-card .dica{ margin: 8px 0 12px; }
 .perfil-remover-foto{ margin-top: 8px; }
 .perfil-voltar{ color: var(--azul); font-weight: 700; text-decoration: none; padding: 4px 2px; }
-.perfil-voltar:hover{ text-decoration: underline; }
+.perfil-voltar:hover{ text-decoration: none; }
 .card-painel .perfil-unidade{ margin: 0; padding: 12px 14px; background: #f3f6fb; border: 1px solid var(--borda); border-radius: 8px; color: var(--texto); }
 .card-perigo{ border-top: 4px solid var(--erro); }
 .card-perigo h2{ color: var(--erro); }
@@ -542,7 +542,7 @@ body.modal-aberto{ overflow: hidden; }
 .social-icons-wrapper a:hover{ transform: translateY(-3px) scale(1.06); }
 .footer-contato{ margin: 14px 0 0; font-size: 14px; }
 .footer-contato a{ color: var(--dourado); }
-.footer-contato a:hover{ text-decoration: underline; }
+.footer-contato a:hover{ text-decoration: none; }
 
 /* Link do DPO (antes era um <button> dentro de um <a> vazio) */
 .coleta2 a.botao-dpo{
@@ -644,8 +644,8 @@ body.modal-aberto{ overflow: hidden; }
 
 /* Checkout em modo demonstração */
 .dica-demo{ margin: 0 0 16px; padding: 10px 14px; background: #fff8e1; border: 1px solid #f1dd9b; border-radius: 10px; color: #6b5200; font-size: .88rem; line-height: 1.5; }
-.btn-demo{ background: none; border: 0; padding: 0; color: var(--azul); font: 700 .88rem var(--fonte); text-decoration: none; border-bottom: 1px dashed var(--azul); cursor: pointer; }
-.btn-demo:hover{ color: var(--dourado-escuro, #8a6e12); border-bottom-color: currentColor; }
+.btn-demo{ background: none; border: 0; padding: 0; color: var(--azul); font: 700 .88rem var(--fonte); text-decoration: none; border-bottom: 0; cursor: pointer; }
+.btn-demo:hover{ color: var(--dourado-escuro, #8a6e12); }
 .btn-finalizar[disabled]{ opacity: .7; cursor: progress; transform: none; }
 
 
@@ -654,8 +654,12 @@ body.modal-aberto{ overflow: hidden; }
    ===================================================================== */
 a.navbar-logo, .navbar a, .site-footer a, .atalho, .perfil-voltar, a.btn-azul, a.btn-contorno{ text-decoration: none; }
 .plano-rodape a, .coleta1_item a, .coleta2_item a, .coleta3_item a, .alerta a, .faq-resposta a{
-    color: var(--azul); font-weight: 700; text-decoration: none; border-bottom: 1px solid rgba(212, 175, 55, .8);
+    color: var(--azul); font-weight: 700; text-decoration: none; border-bottom: 0;
 }
-.plano-rodape a:hover, .coleta1_item a:hover, .alerta a:hover, .faq-resposta a:hover{ border-bottom-color: var(--azul); }
-.btn-link{ text-decoration: none; border-bottom: 1px solid currentColor; padding: 4px 2px; }
+.plano-rodape a:hover, .coleta1_item a:hover, .alerta a:hover, .faq-resposta a:hover{ border-bottom: 0; }
+.btn-link{ text-decoration: none; border-bottom: 0; padding: 4px 2px; }
 .perfil-voltar:hover, .footer-contato a:hover{ text-decoration: none; }
+
+
+/* Sem sublinhado em nenhum link, botão ou texto (inclui hover, foco e visitado) */
+a, a:hover, a:focus, a:active, a:visited, button, button:hover, summary, label{ text-decoration: none; }
