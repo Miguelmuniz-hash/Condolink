@@ -1,0 +1,55 @@
+/* Reservas de áreas de lazer: botão nos cards (areas.php), formulário (reservar.php) e "Minhas reservas" (painel.php).
+   Usa os mesmos tokens e componentes de app.css (btn-azul, selo, checkout-*, campo-ck). */
+
+/* ---------- Card da área (areas.php) ---------- */
+.area_acao{
+    margin-top: auto; padding-top: 6px;
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+}
+.area_acao .btn-azul{ margin: 0; }
+.area_taxa{ color: #4a5b78; font-size: 13px; font-weight: bold; }
+
+/* ---------- Formulário (reservar.php) ---------- */
+.reserva-campos{ display: grid; gap: 20px; }
+.reserva-campos .ciclo{ margin: 0; }
+.campo-ck textarea{
+    width: 100%; box-sizing: border-box; min-height: 90px; padding: 12px 14px; font-size: 1rem; resize: vertical;
+    border: 1px solid #cbd5e1; border-radius: 8px; background: #fafafa; color: var(--texto); font-family: var(--fonte);
+}
+.campo-ck textarea:focus{ border-color: var(--azul); background: #fff; outline: none; box-shadow: 0 0 0 3px rgba(13,46,99,.15); }
+.campo-ck input[type="date"]{ font-family: var(--fonte); }
+.reserva-regras{ margin: 10px 0 0 !important; }
+.reserva-erro-turno{ display: block; margin: -10px 0 0 !important; }
+.reserva-turnos .opcao{ flex: 1 1 130px; }
+.reserva-turnos .opcao span small{ display: block; font-weight: 600; font-size: .78rem; margin-top: 4px; }
+.reserva-turnos .opcao .turno-estado{ color: var(--erro); min-height: 1em; }
+.reserva-turnos .opcao input:disabled + span{ opacity: .55; background: #f1f4f8; cursor: not-allowed; border-style: dashed; }
+.reserva-turnos .opcao:has(input:disabled){ cursor: not-allowed; }
+.reserva-nota{ margin: 16px 0 0; font-size: .86rem; line-height: 1.45; color: #c9d6ec; }
+
+/* ---------- Minhas reservas (painel.php) ---------- */
+.card-reservas{ grid-column: 1 / -1; }
+.reservas-topo{ display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+.reservas-topo h2{ margin: 0 !important; }
+.card-painel .reservas-topo .btn-azul{ margin-top: 0; }
+.reservas-lista{ list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.reserva-item{
+    display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; padding: 12px 14px;
+    border: 1px solid var(--borda); border-radius: 10px; background: #fafbfd;
+}
+.reserva-info{ flex: 1 1 220px; display: grid; gap: 2px; min-width: 0; }
+.reserva-info strong{ color: var(--azul); }
+.reserva-info span, .reserva-info small{ color: var(--texto-suave); font-size: .9rem; overflow-wrap: anywhere; }
+.reserva-acoes{ display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.reserva-acoes form{ margin: 0; }
+.card-painel .reserva-acoes .btn-azul, .card-painel .reserva-acoes .btn-contorno, .card-painel .reserva-acoes .btn-perigo{ margin-top: 0; }
+.reservas-sub{ margin: 18px 0 8px !important; font-size: .82rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--texto-suave) !important; }
+.reserva-item-passada{ opacity: .8; background: #f4f6f9; }
+.selo-confirmada{ background: #e3f4e8; color: var(--sucesso); }
+.selo-concluida{ background: #e8f0fe; color: #0b3a82; }
+.reservas-vazio{ margin: 0 0 4px; }
+
+@media (max-width: 600px){
+    .reserva-item{ align-items: flex-start; }
+    .reserva-acoes{ width: 100%; }
+}

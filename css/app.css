@@ -663,3 +663,48 @@ a.navbar-logo, .navbar a, .site-footer a, .atalho, .perfil-voltar, a.btn-azul, a
 
 /* Sem sublinhado em nenhum link, botão ou texto (inclui hover, foco e visitado) */
 a, a:hover, a:focus, a:active, a:visited, button, button:hover, summary, label{ text-decoration: none; }
+
+
+/* =====================================================================
+   14. Planos: contratação pelo condomínio, preço anual e Pix copia e cola
+   ===================================================================== */
+.banner_plano{ height: auto; min-height: 200px; text-align: center; }
+.banner_plano p{ max-width: 820px; line-height: 1.55; }
+
+.plano-fluxo{
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;
+    width: 92%; max-width: 1100px; margin: 0 auto 30px; font-family: var(--fonte);
+}
+.plano-fluxo-item{
+    background: var(--branco); border: 1px solid var(--borda); border-radius: var(--raio);
+    box-shadow: var(--sombra); padding: 22px 20px; text-align: center;
+}
+.plano-fluxo-num{
+    display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px;
+    border-radius: 50%; background: var(--azul); color: var(--dourado); font-weight: 700; margin-bottom: 10px;
+}
+.plano-fluxo-item h3{ margin: 0 0 6px; color: var(--azul); font-size: 1.05rem; }
+.plano-fluxo-item p{ margin: 0; color: var(--texto-suave); font-size: .92rem; line-height: 1.5; }
+
+.plano-topo .preco-anual{ margin: -6px 0 18px; font-size: 13px; opacity: .85; }
+.plano-topo h2{ margin-bottom: 10px; }
+
+.pix-codigo{ margin: 4px auto 0; max-width: 460px; text-align: left; }
+.pix-codigo label{ display: block; font-weight: 700; color: var(--azul); margin-bottom: 6px; font-size: .9rem; }
+.pix-codigo-linha{ display: flex; gap: 8px; }
+.pix-codigo-linha input{
+    flex: 1; min-width: 0; padding: 10px 12px; border: 1px solid var(--borda); border-radius: 10px;
+    background: #fafafa; font: .82rem monospace; color: var(--texto-suave);
+}
+.pix-codigo-linha button{
+    padding: 10px 16px; border: 0; border-radius: 10px; background: var(--azul); color: #fff;
+    font: 700 .88rem var(--fonte); cursor: pointer;
+}
+.pix-codigo-linha button:hover{ background: var(--azul-2); }
+.pix-demo-aviso{ margin: 12px 0 0; font-size: .85rem; color: #6b5200; background: #fff8e1; border: 1px solid #f1dd9b; border-radius: 10px; padding: 10px 14px; line-height: 1.5; }
+.checkout-contexto{ margin: 10px auto 0; max-width: 640px; color: var(--texto-suave); font-size: .95rem; line-height: 1.5; }
+
+@media (max-width: 800px){
+    .plano-fluxo{ grid-template-columns: 1fr; }
+    .banner_plano h1{ font-size: 28px; }
+}

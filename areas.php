@@ -1,6 +1,6 @@
 <?php
 $titulo = 'Áreas de lazer';
-$cssExtra = ['areas.css'];
+$cssExtra = ['areas.css', 'reservas.css'];
 
 // Áreas cadastradas no banco (tabela areas_comuns). Se o banco estiver
 // indisponível ou vazio, mostra exemplos para a página não ficar vazia.
@@ -9,7 +9,12 @@ $usandoExemplos = false;
 try {
     require_once __DIR__ . '/includes/conexao.php';
     // (antes usava $pdo, variável que nunca existiu nesta página: a consulta falhava e só os exemplos apareciam)
-    $areas = db()->query('SELECT nome, capacidade, regras, status_areas FROM areas_comuns ORDER BY nome')->fetchAll();
+    try {
+        $areas = db()->query('SELECT id_areas, nome, capacidade, regras, status_areas, taxa_reserva FROM areas_comuns ORDER BY nome')->fetchAll();
+    } catch (Throwable $semMigracao) {
+        // database/migracao_v4.sql ainda não foi rodada: lista as áreas sem a taxa de reserva
+        $areas = db()->query('SELECT id_areas, nome, capacidade, regras, status_areas FROM areas_comuns ORDER BY nome')->fetchAll();
+    }
 } catch (Throwable $erro) {
     error_log('areas: ' . $erro->getMessage());
     $areas = [];
@@ -98,6 +103,20 @@ require __DIR__ . '/includes/header.php';
                 </div>
                 <p class="area_capacidade">Até <?= (int) $area['capacidade'] ?> pessoas</p>
                 <p class="area_regras"><?= e($area['regras']) ?></p>
+<?php
+    $idArea = (int) ($area['id_areas'] ?? 0);
+    $taxa   = isset($area['taxa_reserva']) ? (float) $area['taxa_reserva'] : null;
+?>
+                <div class="area_acao">
+<?php if ($manutencao): ?>
+                    <button type="button" class="btn-azul" disabled>Reservas indisponíveis</button>
+<?php else: ?>
+                    <a class="btn-azul" href="reservar.php<?= $idArea > 0 ? '?area=' . $idArea : '' ?>">Reservar espaço</a>
+<?php if ($taxa !== null): ?>
+                    <span class="area_taxa"><?= $taxa > 0 ? 'Taxa: ' . e(moeda($taxa)) : 'Sem taxa' ?></span>
+<?php endif; ?>
+<?php endif; ?>
+                </div>
             </div>
         </article>
 <?php endforeach; ?>

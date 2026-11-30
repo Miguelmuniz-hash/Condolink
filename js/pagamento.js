@@ -113,6 +113,28 @@
     });
   }
 
+  // Pix copia e cola (código fictício de demonstração)
+  var botaoCopiar = document.getElementById('pix-copiar');
+  var campoPix = document.getElementById('pix-codigo');
+  if (botaoCopiar && campoPix) {
+    botaoCopiar.addEventListener('click', function () {
+      function feito() {
+        botaoCopiar.textContent = 'Copiado!';
+        setTimeout(function () { botaoCopiar.textContent = 'Copiar'; }, 2000);
+      }
+      campoPix.select();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(campoPix.value).then(feito, function () {
+          try { document.execCommand('copy'); } catch (e) {}
+          feito();
+        });
+      } else {
+        try { document.execCommand('copy'); } catch (e) {}
+        feito();
+      }
+    });
+  }
+
   form.addEventListener('submit', function (ev) {
     if (campoMetodo.value === 'cartao') {
       var msg = validarCartao();

@@ -13,7 +13,7 @@ $padroes = [
     'RESEND_API_KEY'      => '',
     'MAIL_FROM'           => 'CondoLink <onboarding@resend.dev>',      // troque por um remetente do seu domínio verificado
     'PAGAMENTO_SIMULADO'  => '1',                                       // 1 = não cobra de verdade (demonstração)
-    'DESCONTO_ANUAL'      => '0',                                       // % de desconto no ciclo anual
+    'DESCONTO_ANUAL'      => '15',                                      // % de desconto no ciclo anual
     'DESCONTO_PIX'        => '10',                                      // % de desconto no PIX
     'SESSAO_IDLE_SEGUNDOS'=> '7200',                                    // logout automático por inatividade
     'WHATSAPP_NUMERO'     => '5512992081058',                           // contato oficial (DDI+DDD+número, só dígitos)

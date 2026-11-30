@@ -74,8 +74,9 @@ function campo_erro(array $erros, string $c): string
 <form action="confirmar_email.php" method="POST" novalidate>
 <?= csrf_field() ?>
 <section class="section_confirmar">
-    <h1>Seus Dados</h1>
+    <h1>Dados do Responsável</h1>
     <p>Plano escolhido: <strong><?= e($plano['nome']) ?></strong> · <a href="plano.php">trocar</a></p>
+    <p>A assinatura é feita em nome do condomínio. Informe os dados do síndico ou do administrador responsável pela contratação.</p>
 
 <?php if (!empty($erros['geral'])): ?>
     <div class="alerta alerta-erro" role="alert"><?= e($erros['geral']) ?></div>

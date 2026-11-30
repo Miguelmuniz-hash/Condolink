@@ -68,7 +68,7 @@ $resultado = processar_pagamento($metodo, $v['total'], $idTransacao, $cenario);
 
             if ($resultado['status'] === 'aprovada') {
                 unset($_SESSION['checkout_plano']);
-                flash_set('sucesso', 'Pagamento aprovado! Seu plano ' . $plano['nome'] . ' está ativo.');
+                flash_set('sucesso', 'Pagamento aprovado! O plano ' . $plano['nome'] . ' do seu condomínio está ativo. Os moradores já podem se cadastrar e reservar as áreas de lazer.');
                 redirect('painel.php');
             } elseif ($resultado['status'] === 'pendente') {
                 unset($_SESSION['checkout_plano']);
@@ -101,8 +101,9 @@ $check = 'https://www.image2url.com/r2/default/images/1789341600421-2ab05415-cdd
 
 <section class="checkout" data-mensal="<?= $mensal ?>" data-anual="<?= $anual ?>" data-pix="<?= (float) DESCONTO_PIX ?>">
     <header class="checkout-topo">
-        <h1>Finalizar Compra</h1>
-        <p>Complete os dados abaixo para garantir o plano <strong><?= e($plano['nome']) ?></strong>.</p>
+        <h1>Finalizar Assinatura</h1>
+        <p>Você está contratando o plano <strong><?= e($plano['nome']) ?></strong> para o seu condomínio.</p>
+        <p class="checkout-contexto">Com a assinatura ativa, os moradores poderão se cadastrar no site e reservar as áreas de lazer. Eles não pagam o plano.</p>
     </header>
 
 <?php if (PAGAMENTO_SIMULADO === '1'): ?>
@@ -120,7 +121,7 @@ $check = 'https://www.image2url.com/r2/default/images/1789341600421-2ab05415-cdd
             <fieldset class="ciclo">
                 <legend>Ciclo de cobrança</legend>
                 <label class="opcao"><input type="radio" name="ciclo" value="mensal" <?= $ciclo === 'mensal' ? 'checked' : '' ?>><span>Mensal</span></label>
-                <label class="opcao"><input type="radio" name="ciclo" value="anual" <?= $ciclo === 'anual' ? 'checked' : '' ?>><span>Anual</span></label>
+                <label class="opcao"><input type="radio" name="ciclo" value="anual" <?= $ciclo === 'anual' ? 'checked' : '' ?>><span>Anual<?= (float) DESCONTO_ANUAL > 0 ? ' (' . e((int) DESCONTO_ANUAL) . '% de desconto)' : '' ?></span></label>
             </fieldset>
 
             <div class="checkout-abas" role="tablist">
@@ -160,6 +161,16 @@ $check = 'https://www.image2url.com/r2/default/images/1789341600421-2ab05415-cdd
                     <img src="https://www.image2url.com/r2/default/images/1789408915246-0bf0a8e3-be44-4b6a-a05a-274ca83733e6.png" alt="QR Code PIX de exemplo">
                     <p>Abra o aplicativo do seu banco, escolha pagar com PIX e aponte a câmera para o código.</p>
                 </div>
+                <div class="pix-codigo">
+                    <label for="pix-codigo">Pix copia e cola</label>
+                    <div class="pix-codigo-linha">
+                        <input type="text" id="pix-codigo" readonly value="00020126580014BR.GOV.BCB.PIX0136condolink-demo@exemplo.com5204000053039865802BR5909CONDOLINK6009SAO PAULO62070503***6304DEMO">
+                        <button type="button" id="pix-copiar">Copiar</button>
+                    </div>
+                </div>
+<?php if (PAGAMENTO_SIMULADO === '1'): ?>
+                <p class="pix-demo-aviso">Demonstração: este código é fictício. Clique em <strong>Finalizar Pagamento</strong> para simular a confirmação do Pix.</p>
+<?php endif; ?>
             </div>
 
 
