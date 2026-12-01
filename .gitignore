@@ -17,3 +17,5 @@ Thumbs.db
 # Fotos de perfil enviadas pelos usuários (mantém só a pasta)
 uploads/perfil/*
 !uploads/perfil/.gitkeep
+img/areas
+
