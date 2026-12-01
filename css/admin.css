@@ -1,0 +1,53 @@
+/* CondoLink - admin.css: complementos das páginas administrativas (usa os tokens de app.css). */
+.admin-atalhos .btn-azul, .admin-atalhos .btn-contorno{ min-height: 40px; padding: 8px 16px; font-size: .9rem; }
+
+.admin-form-grid{ display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; align-items: end; }
+.admin-form-grid .campo-largo{ grid-column: 1 / -1; }
+.admin-form-grid textarea{
+    width: 100%; box-sizing: border-box; min-height: 84px; padding: 12px 14px; font: 1rem var(--fonte);
+    border: 1px solid #cbd5e1; border-radius: 8px; background: #fafafa; color: var(--texto); resize: vertical;
+}
+.admin-form-grid textarea:focus{ border-color: var(--azul); background: #fff; outline: none; box-shadow: 0 0 0 3px rgba(13,46,99,.15); }
+.admin-form-grid .campo-erro{ margin: 6px 0 0; }
+.admin-form-acoes{ margin-top: 18px; display: flex; gap: 12px; flex-wrap: wrap; }
+
+.filtro-tipos{ display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.filtro-tipos a{
+    padding: 6px 14px; border-radius: 99px; border: 1px solid var(--borda); background: #fff;
+    color: var(--azul); font: 700 .85rem var(--fonte); text-decoration: none;
+}
+.filtro-tipos a.ativo{ background: var(--azul); border-color: var(--azul); color: #fff; }
+
+.tabela input[type="text"], .tabela input[type="number"]{
+    padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fafafa; font: inherit;
+    max-width: 100%; box-sizing: border-box;
+}
+.tabela input.campo-curto{ width: 90px; }
+.tabela input.campo-medio{ width: 100%; min-width: 150px; }
+.selo-manutencao{ background: #fff3d6; color: var(--aviso); }
+.selo-disponivel{ background: #e3f4e8; color: var(--sucesso); }
+.selo-tipo-Admin{ background: var(--azul); color: #fff; }
+.selo-tipo-Sindico{ background: #fbf1cc; color: #6b5200; }
+.tabela-acoes{ display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.tabela-acoes form{ display: inline; }
+.admin-nota{ color: var(--texto-suave); font-size: .86rem; margin: 10px 0 0; }
+.card-painel h2 + .dica{ margin-top: -4px; }
+
+/* Exportar para planilha */
+.admin-exportar{ display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: -6px 0 20px; font-family: var(--fonte); }
+.admin-exportar label{ font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--texto-suave); }
+.admin-exportar select{
+    min-height: 38px; padding: 6px 12px; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff;
+    color: var(--texto); font: .9rem var(--fonte); max-width: 100%; box-sizing: border-box;
+}
+.admin-exportar .btn-contorno{ min-height: 38px; padding: 6px 14px; font-size: .85rem; }
+
+/* Gráficos de rosca */
+.admin-graficos{ display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 24px; }
+.grafico-item{ margin: 0; min-width: 0; text-align: center; }
+.grafico-item h3{ margin: 0 0 10px; font-size: .95rem; color: var(--azul); }
+.grafico-box{ position: relative; height: 270px; }
+.card-painel .grafico-vazio, .grafico-vazio{
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    margin: 0; padding: 0 12px; text-align: center; color: var(--texto-suave); font-size: .9rem;
+}
